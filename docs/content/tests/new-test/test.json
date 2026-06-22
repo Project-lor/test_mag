@@ -1,0 +1,2579 @@
+{
+  "schemaVersion": 1,
+  "id": "new-test",
+  "version": 1,
+  "title": "Вариант_1",
+  "description": "variant_1",
+  "language": "kk",
+  "instructions": "Сұрақтарға жауап бересіз",
+  "headerLinks": [],
+  "socialBlock": {
+    "enabled": false,
+    "title": "",
+    "links": []
+  },
+  "watermark": {
+    "enabled": true,
+    "text": "eSepte ONLINE",
+    "opacity": 0.08,
+    "size": "medium"
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "title": "АҒЫЛШЫН",
+      "description": "",
+      "passages": [
+        {
+          "title": "Christmas",
+          "text": "A Christian holiday signifying the birth of Jesus, Christmas is widely celebrated and enjoyed across the United States and the world. The holiday always falls on 25 December (regardless of the day of the week), and is typically accompanied by decorations, presents, and special meals.\n\nSpecifically, the legend behind Christmas (and the one that most children are told) is that Santa Claus, a bearded, hefty, jolly, and red-jacket-wearing old man who lives in the North Pole, spends the year crafting presents with his elves, or small, festive, excited Santa-assistants. All the children who behave throughout the year are admitted to the Good List, and will presumably receive their desired gifts on Christmas, while those who don't behave are placed on the Naughty List, and will presumably receive a lump of coal.\n\nSanta Claus is said to fly around the Christmas sky in a sled powered by his magical reindeer, or cold-resistant, mythically powered, individually named animals, delivering presents to each child's house in the process. Santa is also expected to slide through chimneys to deliver these presents, and children sometimes arrange cookies or other treats on a plate for him to enjoy.\n\nGifts are placed underneath a Christmas tree, or a pine tree that's decorated with ornaments and/or lights and is symbolic of the holiday. Additionally, smaller gifts may be placed inside a stocking, or a sock-shaped, holiday-specific piece of fabric that's generally hung on the mantle of a fireplace. A Christmas tree's ornaments, or hanging, typically spherical decorations, in addition to the mentioned lights, may be accompanied by a star, or a representation of the Star of Jerusalem that the Three Apostles followed while bringing Baby Jesus gifts and honoring him, in the Bible.",
+          "id": "christmas"
+        },
+        {
+          "title": "Washington, D.C.",
+          "text": "Yesterday, Stephen returned from a trip to Washington, D.C., the capital of the United States. His visit took place during the week prior to the Fourth of July. Logically, there were many activities and celebrations in town in preparation for Independence Day. During his stay in the city, Stephen visited a lot of important historical sites and monuments, and he left with a deeper understanding of the political history of the United States.\n\nStephen spent a lot of time outdoors exploring the important monuments surrounding Capitol Hill. Of course, he saw the White House from its outside gate at 1600 Pennsylvania Avenue. Stephen also visited the Washington Monument, the Jefferson Memorial, and the Lincoln Memorial. These statues and pavilions are dedicated to former U.S. presidents. They commemorate the contributions that these leaders made throughout American history. Washington, D.C. also has several war memorials dedicated to fallen soldiers during the major wars of the 20th century.\n\nAway from the Capitol Hill area, Washington, D.C. has many museums and art galleries worth visiting. Stephen enjoyed his visit to Washington, D.C. because he learned a lot more about American history after touring each important landmark.",
+          "id": "washington-d-c"
+        }
+      ],
+      "questions": [
+        {
+          "id": "question-1-2",
+          "type": "single-choice",
+          "prompt": "Carmen’s teacher is from ___.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Mexico"
+            },
+            {
+              "id": "b",
+              "text": "Italy"
+            },
+            {
+              "id": "c",
+              "text": "Spain"
+            },
+            {
+              "id": "d",
+              "text": "the USA"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-1---АУДИО.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-2",
+          "type": "single-choice",
+          "prompt": "Carmen studies in ___.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Mexico"
+            },
+            {
+              "id": "b",
+              "text": "Madrid"
+            },
+            {
+              "id": "c",
+              "text": "Glasgow"
+            },
+            {
+              "id": "d",
+              "text": "New York"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-1---АУДИО-2.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-3",
+          "type": "single-choice",
+          "prompt": "___ is Germany.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Karl"
+            },
+            {
+              "id": "b",
+              "text": "Carmen"
+            },
+            {
+              "id": "c",
+              "text": "the teacher"
+            },
+            {
+              "id": "d",
+              "text": "Jose"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-1---АУДИО-3.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-4",
+          "type": "single-choice",
+          "prompt": "___ is an excellent teacher.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Helen"
+            },
+            {
+              "id": "b",
+              "text": "The director"
+            },
+            {
+              "id": "c",
+              "text": "Her friend"
+            },
+            {
+              "id": "d",
+              "text": "Carmen"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-1---АУДИО-4.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-5",
+          "type": "single-choice",
+          "prompt": "Carmen tells us what she likes about ___.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Madrid"
+            },
+            {
+              "id": "b",
+              "text": "Glasgow"
+            },
+            {
+              "id": "c",
+              "text": "King's school"
+            },
+            {
+              "id": "d",
+              "text": "her English course"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-1---АУДИО-5.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-6",
+          "type": "single-choice",
+          "prompt": "___ is from Mexico.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Jose"
+            },
+            {
+              "id": "b",
+              "text": "the director"
+            },
+            {
+              "id": "c",
+              "text": "the teacher"
+            },
+            {
+              "id": "d",
+              "text": "Carmen"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-1---АУДИО-6.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-7",
+          "type": "single-choice",
+          "prompt": "Carmen's ___ is French.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "teacher"
+            },
+            {
+              "id": "b",
+              "text": "mother"
+            },
+            {
+              "id": "c",
+              "text": "father"
+            },
+            {
+              "id": "d",
+              "text": "friend"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-1---АУДИО-7.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-8",
+          "type": "single-choice",
+          "prompt": "The ___ are from many different countries.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "directors"
+            },
+            {
+              "id": "b",
+              "text": "parents"
+            },
+            {
+              "id": "c",
+              "text": "technicians"
+            },
+            {
+              "id": "d",
+              "text": "students"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-1---АУДИО-8.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-9",
+          "type": "single-choice",
+          "prompt": "Maria is annoyed that people tend to ___.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "talk to much"
+            },
+            {
+              "id": "b",
+              "text": "complain and shout at her"
+            },
+            {
+              "id": "c",
+              "text": "be late for work"
+            },
+            {
+              "id": "d",
+              "text": "to be too strict"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-2---АУДИО.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-10",
+          "type": "single-choice",
+          "prompt": "Maria's work place is like a/an ___.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "office"
+            },
+            {
+              "id": "b",
+              "text": "laboratory"
+            },
+            {
+              "id": "c",
+              "text": "cubicle"
+            },
+            {
+              "id": "d",
+              "text": "dormitory"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-2---АУДИО-2.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-11",
+          "type": "single-choice",
+          "prompt": "We can infer that Maria jumps as she hears the phone at home because she ___ all day.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "answers calls"
+            },
+            {
+              "id": "b",
+              "text": "cells mobiles"
+            },
+            {
+              "id": "c",
+              "text": "seats in a cubicle"
+            },
+            {
+              "id": "d",
+              "text": "shouts at customers"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-2---АУДИО-3.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-12",
+          "type": "single-choice",
+          "prompt": "Maria's company is located in ___.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Milan"
+            },
+            {
+              "id": "b",
+              "text": "Michigan"
+            },
+            {
+              "id": "c",
+              "text": "Madrid"
+            },
+            {
+              "id": "d",
+              "text": "Manchester"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-2---АУДИО-4.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-13",
+          "type": "single-choice",
+          "prompt": "She smokes too much, and can't sleep well because of ___.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "her husband’s job"
+            },
+            {
+              "id": "b",
+              "text": "street noise"
+            },
+            {
+              "id": "c",
+              "text": "neighbors' pets"
+            },
+            {
+              "id": "d",
+              "text": "the phone"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-2---АУДИО-5.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-14",
+          "type": "single-choice",
+          "prompt": "Maria deals with ___ during her working day.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "games"
+            },
+            {
+              "id": "b",
+              "text": "calls"
+            },
+            {
+              "id": "c",
+              "text": "talks"
+            },
+            {
+              "id": "d",
+              "text": "noise"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-2---АУДИО-6.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-15",
+          "type": "single-choice",
+          "prompt": "Maria is not satisfied with job so that she wants to ___.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "reduce"
+            },
+            {
+              "id": "b",
+              "text": "hire"
+            },
+            {
+              "id": "c",
+              "text": "fire"
+            },
+            {
+              "id": "d",
+              "text": "quit"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-2---АУДИО-7.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-16",
+          "type": "single-choice",
+          "prompt": "Maria wants to cut off the phone at ___.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "the boss's room"
+            },
+            {
+              "id": "b",
+              "text": "her neighbor’s home"
+            },
+            {
+              "id": "c",
+              "text": "home"
+            },
+            {
+              "id": "d",
+              "text": "her work"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "audio": {
+              "src": "media/TEXT-2---АУДИО-8.mp3",
+              "caption": ""
+            }
+          }
+        },
+        {
+          "id": "question-17",
+          "type": "single-choice",
+          "prompt": "“What is ___ name?” “My name’s Ronaldo.”",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "your"
+            },
+            {
+              "id": "b",
+              "text": "his"
+            },
+            {
+              "id": "c",
+              "text": "my"
+            },
+            {
+              "id": "d",
+              "text": "her"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-18",
+          "type": "single-choice",
+          "prompt": "My friend lives in ___.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Hollands"
+            },
+            {
+              "id": "b",
+              "text": "Holland"
+            },
+            {
+              "id": "c",
+              "text": "the Holland"
+            },
+            {
+              "id": "d",
+              "text": "a Holland"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-19",
+          "type": "single-choice",
+          "prompt": "The weather is awful, it ___ all day.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "is raining"
+            },
+            {
+              "id": "b",
+              "text": "rained"
+            },
+            {
+              "id": "c",
+              "text": "has been raining"
+            },
+            {
+              "id": "d",
+              "text": "has rained"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-20",
+          "type": "single-choice",
+          "prompt": "Find an example of Subjunctive mood.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Give me an answer"
+            },
+            {
+              "id": "b",
+              "text": "I wish I could give you an answer"
+            },
+            {
+              "id": "c",
+              "text": "I can give you an answer"
+            },
+            {
+              "id": "d",
+              "text": "Could I give you an answer?"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-21",
+          "type": "single-choice",
+          "prompt": "I decided ___ to him because I was wrong.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "to apologize"
+            },
+            {
+              "id": "b",
+              "text": "apologizing"
+            },
+            {
+              "id": "c",
+              "text": "apologized"
+            },
+            {
+              "id": "d",
+              "text": "apologize"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-22",
+          "type": "single-choice",
+          "prompt": "I remember this man ___ the competition.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "winning"
+            },
+            {
+              "id": "b",
+              "text": "wined"
+            },
+            {
+              "id": "c",
+              "text": "win"
+            },
+            {
+              "id": "d",
+              "text": "won"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-23",
+          "type": "single-choice",
+          "prompt": "She had paint on her hands because she ___ all the day.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "has been drawing"
+            },
+            {
+              "id": "b",
+              "text": "was drawing"
+            },
+            {
+              "id": "c",
+              "text": "had been drawing"
+            },
+            {
+              "id": "d",
+              "text": "have been drawing"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-24",
+          "type": "single-choice",
+          "prompt": "They ___ like this before.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "were never quarreled"
+            },
+            {
+              "id": "b",
+              "text": "never has quarreled"
+            },
+            {
+              "id": "c",
+              "text": "never quarrel"
+            },
+            {
+              "id": "d",
+              "text": "have never quarreled"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-25",
+          "type": "single-choice",
+          "prompt": "In the evening we went to ___ theatre.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "an"
+            },
+            {
+              "id": "b",
+              "text": "the"
+            },
+            {
+              "id": "c",
+              "text": "a"
+            },
+            {
+              "id": "d",
+              "text": "-"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-26",
+          "type": "single-choice",
+          "prompt": "The Indicative Mood:",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Parking prohibited"
+            },
+            {
+              "id": "b",
+              "text": "All the stories were interesting."
+            },
+            {
+              "id": "c",
+              "text": "If only I finished this exercise on time."
+            },
+            {
+              "id": "d",
+              "text": "A nice day"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-27",
+          "type": "single-choice",
+          "prompt": "She is very keen ___ the course.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "does"
+            },
+            {
+              "id": "b",
+              "text": "do"
+            },
+            {
+              "id": "c",
+              "text": "to be done"
+            },
+            {
+              "id": "d",
+              "text": "to do"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-28",
+          "type": "single-choice",
+          "prompt": "I think I ___ free tomorrow.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "be going to be"
+            },
+            {
+              "id": "b",
+              "text": "are going"
+            },
+            {
+              "id": "c",
+              "text": "will have been"
+            },
+            {
+              "id": "d",
+              "text": "will be"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-29",
+          "type": "single-choice",
+          "prompt": "There will be no computer class tomorrow as we are upgrading the computer server.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Subjunctive Mood"
+            },
+            {
+              "id": "b",
+              "text": "Imperative Mood"
+            },
+            {
+              "id": "c",
+              "text": "Indicative Mood"
+            },
+            {
+              "id": "d",
+              "text": "Interrogative Mood"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-30",
+          "type": "single-choice",
+          "prompt": "I was very tired when I got home, because I ___ hard all day.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "has been working"
+            },
+            {
+              "id": "b",
+              "text": "had been working"
+            },
+            {
+              "id": "c",
+              "text": "have worked"
+            },
+            {
+              "id": "d",
+              "text": "have been working"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-31",
+          "type": "single-choice",
+          "prompt": "The work ___ by 6 o’clock.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "will be done"
+            },
+            {
+              "id": "b",
+              "text": "will do"
+            },
+            {
+              "id": "c",
+              "text": "will has been done"
+            },
+            {
+              "id": "d",
+              "text": "will have been done"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-32",
+          "type": "single-choice",
+          "prompt": "“___ pen is this?”",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Who"
+            },
+            {
+              "id": "b",
+              "text": "Whose"
+            },
+            {
+              "id": "c",
+              "text": "Which"
+            },
+            {
+              "id": "d",
+              "text": "That"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-33",
+          "type": "single-choice",
+          "prompt": "I was bad ___ lying.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "in"
+            },
+            {
+              "id": "b",
+              "text": "of"
+            },
+            {
+              "id": "c",
+              "text": "at"
+            },
+            {
+              "id": "d",
+              "text": "-"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-34",
+          "type": "single-choice",
+          "prompt": "Active and Passive voice: Children should ___ warned not to speak to strangers.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "be"
+            },
+            {
+              "id": "b",
+              "text": "are"
+            },
+            {
+              "id": "c",
+              "text": "-"
+            },
+            {
+              "id": "d",
+              "text": "were"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-35",
+          "type": "single-choice",
+          "prompt": "On what date does Christmas take place?",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "The date varies from year to year"
+            },
+            {
+              "id": "b",
+              "text": "20th December"
+            },
+            {
+              "id": "c",
+              "text": "31st December"
+            },
+            {
+              "id": "d",
+              "text": "25th December"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "christmas"
+        },
+        {
+          "id": "question-36",
+          "type": "single-choice",
+          "prompt": "Which mythical figure is said to deliver presents on Christmas?",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "The Easter Bunny"
+            },
+            {
+              "id": "b",
+              "text": "Saint Patrick"
+            },
+            {
+              "id": "c",
+              "text": "Santa Claus"
+            },
+            {
+              "id": "d",
+              "text": "Christmas Angel"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "christmas"
+        },
+        {
+          "id": "question-37",
+          "type": "single-choice",
+          "prompt": "The holiday always falls on ___ (regardless of the day of the week), and is typically accompanied by decorations, presents, and special meals.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "25 January"
+            },
+            {
+              "id": "b",
+              "text": "25 December"
+            },
+            {
+              "id": "c",
+              "text": "15 December"
+            },
+            {
+              "id": "d",
+              "text": "25 November"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "christmas"
+        },
+        {
+          "id": "question-38",
+          "type": "single-choice",
+          "prompt": "How are children's present requests said to be granted or denied on Christmas?",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Randomly"
+            },
+            {
+              "id": "b",
+              "text": "Through a specially designed mathematical formula"
+            },
+            {
+              "id": "c",
+              "text": "Nobody is quite sure"
+            },
+            {
+              "id": "d",
+              "text": "By reviewing their presence on either the \"Good\" or \"Naughty\" List"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "christmas"
+        },
+        {
+          "id": "question-39",
+          "type": "single-choice",
+          "prompt": "___ is said to fly around the Christmas sky in a sled powered by his magical reindeer, or cold-resistant, mythically powered, individually named animals, delivering presents to each child's house in the process.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Magical reindeer"
+            },
+            {
+              "id": "b",
+              "text": "Snow Maiden"
+            },
+            {
+              "id": "c",
+              "text": "Santa Claus"
+            },
+            {
+              "id": "d",
+              "text": "Christmas Angel"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "christmas"
+        },
+        {
+          "id": "question-40",
+          "type": "single-choice",
+          "prompt": "Which parties are said to help Santa Claus make and deliver presents?",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Elves"
+            },
+            {
+              "id": "b",
+              "text": "He performs the work himself"
+            },
+            {
+              "id": "c",
+              "text": "Magical reindeer"
+            },
+            {
+              "id": "d",
+              "text": "A and C"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "christmas"
+        },
+        {
+          "id": "question-41",
+          "type": "single-choice",
+          "prompt": "Santa Claus, a bearded, hefty, jolly, and red-jacket-wearing old man who lives in the ___ Pole, spends the year crafting presents with his elves, or small, festive, excited Santa-assistants.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "South"
+            },
+            {
+              "id": "b",
+              "text": "North"
+            },
+            {
+              "id": "c",
+              "text": "West"
+            },
+            {
+              "id": "d",
+              "text": "East"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "christmas"
+        },
+        {
+          "id": "question-42",
+          "type": "single-choice",
+          "prompt": "On Christmas, where are presents typically found?",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Underneath the Christmas tree and in stockings"
+            },
+            {
+              "id": "b",
+              "text": "In the chimney"
+            },
+            {
+              "id": "c",
+              "text": "In the mailbox"
+            },
+            {
+              "id": "d",
+              "text": "Hidden throughout the house"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "christmas"
+        },
+        {
+          "id": "question-43",
+          "type": "single-choice",
+          "prompt": "Why is Washington, D.C. important for the United States?",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "It is a great vacation spot."
+            },
+            {
+              "id": "b",
+              "text": "It's where the Fourth of July was first celebrated."
+            },
+            {
+              "id": "c",
+              "text": "It offers the most outdoor tourism."
+            },
+            {
+              "id": "d",
+              "text": "It is the nation's capital."
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "washington-d-c"
+        },
+        {
+          "id": "question-44",
+          "type": "single-choice",
+          "prompt": "Yesterday, Stephen returned from a trip to Washington, D.C., the capital of the ___.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "London"
+            },
+            {
+              "id": "b",
+              "text": "United States"
+            },
+            {
+              "id": "c",
+              "text": "Canada"
+            },
+            {
+              "id": "d",
+              "text": "United Kingdom"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "washington-d-c"
+        },
+        {
+          "id": "question-45",
+          "type": "single-choice",
+          "prompt": "Stephen returned from a trip to Washington, D.C., the capital of the United States. His visit took place during the week prior to the Fourth of ___.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "September"
+            },
+            {
+              "id": "b",
+              "text": "June"
+            },
+            {
+              "id": "c",
+              "text": "July"
+            },
+            {
+              "id": "d",
+              "text": "August"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "washington-d-c"
+        },
+        {
+          "id": "question-46",
+          "type": "single-choice",
+          "prompt": "Which phrase best describes \"the Fourth of July” in the United States?",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Washington, D.C."
+            },
+            {
+              "id": "b",
+              "text": "Independence Day"
+            },
+            {
+              "id": "c",
+              "text": "American history"
+            },
+            {
+              "id": "d",
+              "text": "Capitol Hill"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "washington-d-c"
+        },
+        {
+          "id": "question-47",
+          "type": "single-choice",
+          "prompt": "\"1600 Pennsylvania Avenue” represents:",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Washington D.C.'s main downtown area"
+            },
+            {
+              "id": "b",
+              "text": "The name of Stephen's hotel"
+            },
+            {
+              "id": "c",
+              "text": "The location of the Washington Monument"
+            },
+            {
+              "id": "d",
+              "text": "The White House's address"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "washington-d-c"
+        },
+        {
+          "id": "question-48",
+          "type": "single-choice",
+          "prompt": "Washington, Jefferson, and Lincoln can best be identified as:",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Presidents"
+            },
+            {
+              "id": "b",
+              "text": "Senators"
+            },
+            {
+              "id": "c",
+              "text": "War Heroes"
+            },
+            {
+              "id": "d",
+              "text": "Buildings"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "washington-d-c"
+        },
+        {
+          "id": "question-49",
+          "type": "single-choice",
+          "prompt": "Apart from Capitol Hill, what else does Washington, D.C. offer for tourists to visit?",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Tall skyscrapers"
+            },
+            {
+              "id": "b",
+              "text": "A theme park"
+            },
+            {
+              "id": "c",
+              "text": "Art galleries and museums"
+            },
+            {
+              "id": "d",
+              "text": "America's largest shopping mall"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "washington-d-c"
+        },
+        {
+          "id": "question-50",
+          "type": "single-choice",
+          "prompt": "Stephen also visited the Washington Monument, the Jefferson Memorial, and the ___ Memorial.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Theodore Roosevelt"
+            },
+            {
+              "id": "b",
+              "text": "John Kennedy"
+            },
+            {
+              "id": "c",
+              "text": "Lincoln"
+            },
+            {
+              "id": "d",
+              "text": "Richard Nixon"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "washington-d-c"
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "title": "АНАЛИТИКАЛЫҚ ОЙЛАУ",
+      "description": "",
+      "passages": [
+        {
+          "id": "item",
+          "title": "Бәйшешек",
+          "text": "Бәйшешек, Запырангүл (лат. Crocus) – көп жылдық тамыр түйнекті өсімдік. Әлемде бұл гүлдің 80-ге жуық түрі бар. Қазақстанда Жоңғар Алатауында, Кетпен жотасында, Қаратауда өседі. Запырангүлдің Алатау бәйшешегі және Корольков бәйшешегі деген түрлері бар. Наурыз – мамыр айларында гүлдейді. Гүлдері түнге қарай және бұлтты күндері жабылып қалады. Бәйшешек пен Запырангүлдер - сәндік өсімдіктер."
+        },
+        {
+          "id": "item-2",
+          "title": "Алоэ",
+          "text": "Алоэ үй ішінде өсірілетін, әсем де денсаулыққа пайдалы әрі кең таралған өсімдік түрі. Бұл өсімдік халықтық және медициналық тәжірибеде кең қолданылады.\n\nАлоэ лалагүлділер тұқымдасына жатады, оның жапырағының сөлін емдікке пайдаланады. Оның кейбір түрі шырмауық тәріздес, мәңгі жасыл, қуаңшылыққа төзімді. Мағынасы «ащы» дегенді білдіреді."
+        },
+        {
+          "id": "item-3",
+          "title": "Ағаш",
+          "text": "Ағаш өзіне пайдалы затты атмосферадан алады. Ал оннан бірін топырақтан алады. Әр ағаш өмірінің соңына дейін тонна-тонна көмірқышқыл газын өңдеумен болады. Ағаш бір жылда мың шақырым жол жүрген көліктен шыққан газды жұтады. Бір ағаш жылына 100 кубометр, яғни 120 келі оттек шығарады. Мұнша көлемдегі оттегі шағын отбасыға бір жылға жетеді. Орманда жүрген адамның жүрек қағысы минутына 20 соққыға баяулайды, тыныс алуы жеңілдейді. Жүйке жүйесінің тітіркенуі тоқтап, тыныштала түседі.\n\nАдамдар үйінің айналасына шырша, арша, қарағай секілді ағаштарды отырғызғанды жақсы көреді. Өйткені бұл ағаштар ауа тазарту тұрғысынан бірінші орында тұр."
+        },
+        {
+          "id": "item-4",
+          "title": "Тасбақа",
+          "text": "Жер бетіндегі ерекше тіршілік иелерінің бірі – тасбақа орташа есеппен 200 жылдай астам өмір сүреді. Тасбақалардың ұзақ жасауының құпиясы ішкі ағзаларына байланысты. Олардың ішкі ағзалары қартайғанда да жастық шағындағыдай жұмыс жасайды екен."
+        }
+      ],
+      "questions": [
+        {
+          "id": "question-1-3",
+          "type": "single-choice",
+          "prompt": "Бағанды салыстырыңыз:",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Берілген мәлімет жеткіліксіз"
+            },
+            {
+              "id": "b",
+              "text": "A шамасы үлкен"
+            },
+            {
+              "id": "c",
+              "text": "Шамалар тең"
+            },
+            {
+              "id": "d",
+              "text": "B шамасы үлкен"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "image": {
+              "src": "media/Снимок-экрана-2026-06-22-215539.png",
+              "alt": "Таблица"
+            }
+          }
+        },
+        {
+          "id": "question-2-2",
+          "type": "single-choice",
+          "prompt": "Мәндерді салыстырыңыз: $a=15*\\sqrt{81}$, $b=25*\\sqrt{25}$, $c=21*\\sqrt{36}$",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": " a шамасы b, c-дан үлкен"
+            },
+            {
+              "id": "b",
+              "text": " b шамасы a, c-дан үлкен"
+            },
+            {
+              "id": "c",
+              "text": " c шамасы a, b-дан үлкен"
+            },
+            {
+              "id": "d",
+              "text": " Барлық шамалар тең"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-3-2",
+          "type": "single-choice",
+          "prompt": "Теңсіздікті шешіңдер: $4x+1 \\leq 3x-5$",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "$x \\geq 6$"
+            },
+            {
+              "id": "b",
+              "text": "$x=6$"
+            },
+            {
+              "id": "c",
+              "text": "$x \\geq -6$"
+            },
+            {
+              "id": "d",
+              "text": "$x \\leq -6$"
+            },
+            {
+              "id": "e",
+              "text": "$x=6$"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-4-2",
+          "type": "single-choice",
+          "prompt": "Бағанды салыстырыңыз:",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Берілген мәлімет жеткіліксіз"
+            },
+            {
+              "id": "b",
+              "text": "A шамасы үлкен"
+            },
+            {
+              "id": "c",
+              "text": "Шамалар тең"
+            },
+            {
+              "id": "d",
+              "text": "B шамасы үлкен"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "image": {
+              "src": "media/Снимок-экрана-2026-06-22-215745.png",
+              "alt": "Таблица"
+            }
+          }
+        },
+        {
+          "id": "question-5-2",
+          "type": "single-choice",
+          "prompt": "Бақшада гүлдердің алуан түрлері өсіп тұр. Диаграммадағы мәліметтер бойынша кестедегі A және B бағандарының мәндерін салыстырыңыз.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Берілген мәлімет жеткіліксіз"
+            },
+            {
+              "id": "b",
+              "text": "A шамасы үлкен"
+            },
+            {
+              "id": "c",
+              "text": "Шамалар тең"
+            },
+            {
+              "id": "d",
+              "text": "B шамасы үлкен"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "image": {
+              "src": "media/Снимок-экрана-2026-06-22-220030.png",
+              "alt": "Таблица"
+            }
+          }
+        },
+        {
+          "id": "question-6-2",
+          "type": "single-choice",
+          "prompt": "Теңіз суының 95%-ы ғана су, қалғаны тұз. 6 т теңіз суында қанша тұз бар?",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "150 кг"
+            },
+            {
+              "id": "b",
+              "text": "180 кг"
+            },
+            {
+              "id": "c",
+              "text": "210 кг"
+            },
+            {
+              "id": "d",
+              "text": "240 кг"
+            },
+            {
+              "id": "e",
+              "text": "300кг"
+            }
+          ],
+          "correctOptionIds": [
+            "e"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-7-2",
+          "type": "single-choice",
+          "prompt": "Теңдеудің түбірлерінің қосындысын табыңдар: $x^2+2x-3=0$",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "$-2$"
+            },
+            {
+              "id": "b",
+              "text": "$-3$"
+            },
+            {
+              "id": "c",
+              "text": "$3$"
+            },
+            {
+              "id": "d",
+              "text": "$2$"
+            },
+            {
+              "id": "e",
+              "text": "$1$"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-8-2",
+          "type": "single-choice",
+          "prompt": "Бағанды салыстырыңыз:",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Берілген мәлімет жеткіліксіз"
+            },
+            {
+              "id": "b",
+              "text": "A шамасы үлкен"
+            },
+            {
+              "id": "c",
+              "text": "Шамалар тең"
+            },
+            {
+              "id": "d",
+              "text": "B шамасы үлкен"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "image": {
+              "src": "media/Снимок-экрана-2026-06-22-220228.png",
+              "alt": "Таблица"
+            }
+          }
+        },
+        {
+          "id": "question-9-2",
+          "type": "single-choice",
+          "prompt": "Теңдеуді шешіңдер: $\\frac{x}{3}+\\frac{x}{2}=\\frac{x}{6}+2$",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "$x=-3$"
+            },
+            {
+              "id": "b",
+              "text": "$x=-2$"
+            },
+            {
+              "id": "c",
+              "text": "$x=4$"
+            },
+            {
+              "id": "d",
+              "text": "$x=3$"
+            },
+            {
+              "id": "e",
+              "text": "$x=5$"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-10-2",
+          "type": "single-choice",
+          "prompt": "Төмендегі бір сыныптың математика пәнінің емтихан нәтижелері көрсетілген болса, бұл ұпайлардың арифметикалық ортасын табыңыз.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "38"
+            },
+            {
+              "id": "b",
+              "text": "48"
+            },
+            {
+              "id": "c",
+              "text": "58"
+            },
+            {
+              "id": "d",
+              "text": "68"
+            },
+            {
+              "id": "e",
+              "text": "78"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "image": {
+              "src": "media/Снимок-экрана-2026-06-22-220316.png",
+              "alt": "График"
+            }
+          }
+        },
+        {
+          "id": "question-11-2",
+          "type": "single-choice",
+          "prompt": "Бағанды салыстырыңыз:",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "A шамасы B, C-дан үлкен"
+            },
+            {
+              "id": "b",
+              "text": "B шамасы A, C-дан үлкен"
+            },
+            {
+              "id": "c",
+              "text": "C шамасы A, B-дан үлкен"
+            },
+            {
+              "id": "d",
+              "text": "Барлық шамалар тең"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "image": {
+              "src": "media/Снимок-экрана-2026-06-22-220341.png",
+              "alt": "Таблица"
+            }
+          }
+        },
+        {
+          "id": "question-12-2",
+          "type": "single-choice",
+          "prompt": "$x$-тің мәні? $\\frac{5x}{6}-\\frac{3x}{8}=\\frac{x}{12}+9$",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\frac{13}{24}$"
+            },
+            {
+              "id": "b",
+              "text": "24"
+            },
+            {
+              "id": "c",
+              "text": "1"
+            },
+            {
+              "id": "d",
+              "text": "15"
+            },
+            {
+              "id": "e",
+              "text": "$\\frac{1}{12}$"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-13-2",
+          "type": "single-choice",
+          "prompt": "Берілген кестені толтыр.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "10; 20; 6"
+            },
+            {
+              "id": "b",
+              "text": "10; 20; 7"
+            },
+            {
+              "id": "c",
+              "text": "10; 21; 6"
+            },
+            {
+              "id": "d",
+              "text": "10; 20; 8"
+            },
+            {
+              "id": "e",
+              "text": "15; 20; 6"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "image": {
+              "src": "media/Снимок-экрана-2026-06-22-220417.png",
+              "alt": "Таблица"
+            }
+          }
+        },
+        {
+          "id": "question-14-2",
+          "type": "single-choice",
+          "prompt": "$2027^{2018}$ дәрежесіндегі соңғы саны $a$, $2018^{1964}$ дәрежесіндегі соңғы саны $b$, $2022^{1861}$ дәрежесіндегі соңғы саны $c$ болса, төмендегі жауаптарды салыстырыңыз.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "$a<b<c$"
+            },
+            {
+              "id": "b",
+              "text": "$a<b>c$"
+            },
+            {
+              "id": "c",
+              "text": "$a<c<b$"
+            },
+            {
+              "id": "d",
+              "text": "$a>b<c$"
+            },
+            {
+              "id": "e",
+              "text": "$c<b<a$"
+            }
+          ],
+          "correctOptionIds": [
+            "e"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-15-2",
+          "type": "single-choice",
+          "prompt": "Берілген кестедегі мәлімет бойынша дұрыс тұжырымды көрсетіңіз.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "$A=B$"
+            },
+            {
+              "id": "b",
+              "text": "$2A<B$"
+            },
+            {
+              "id": "c",
+              "text": "$A<B$"
+            },
+            {
+              "id": "d",
+              "text": "$A=2B$"
+            },
+            {
+              "id": "e",
+              "text": "$A>B$"
+            }
+          ],
+          "correctOptionIds": [
+            "e"
+          ],
+          "explanation": "@eSepte_online",
+          "media": {
+            "image": {
+              "src": "media/Снимок-экрана-2026-06-22-220458.png",
+              "alt": "Таблица "
+            }
+          }
+        },
+        {
+          "id": "question-16-2",
+          "type": "single-choice",
+          "prompt": "Мәтіндегі бос орынды толтырыңыз. Сөзге ағып тұрған, қызыл тілді, сөзге жүйрік, ойы сергек те алғыр адам ____.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Шешен"
+            },
+            {
+              "id": "b",
+              "text": "Әділқазы"
+            },
+            {
+              "id": "c",
+              "text": "Дана"
+            },
+            {
+              "id": "d",
+              "text": "Ақылғой"
+            },
+            {
+              "id": "e",
+              "text": "Көсем"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-17-2",
+          "type": "single-choice",
+          "prompt": "Мәтіндегі бос орынды толтырыңыз. Шұбат түйе сүтінен ашытылады. Оның емдік қасиеті мол. Шұбат – асқазан, түрлі ішек ауруларына бірден-бір шипалы сусын. Шұбаттың ____ тіл үйіреді.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "қасиеті"
+            },
+            {
+              "id": "b",
+              "text": "дәмі"
+            },
+            {
+              "id": "c",
+              "text": "иісі"
+            },
+            {
+              "id": "d",
+              "text": "шипасы"
+            },
+            {
+              "id": "e",
+              "text": "емі"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-18-2",
+          "type": "single-choice",
+          "prompt": "Мәтіндегі бос орынды толтырыңыз. ____ індетінің салдарынан дүниежүзіндегі мектеп оқушылары мен студенттердің басым көпшілігі қашықтан оқуға көшті. Бұл жұмыстың тәсілі мен мазмұнын түбегейлі өзгертуде.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "гепатит"
+            },
+            {
+              "id": "b",
+              "text": "псориаз"
+            },
+            {
+              "id": "c",
+              "text": "коронавирус"
+            },
+            {
+              "id": "d",
+              "text": "витилиго"
+            },
+            {
+              "id": "e",
+              "text": "холера"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online"
+        },
+        {
+          "id": "question-19-2",
+          "type": "single-choice",
+          "prompt": "Бос орынды толтырыңыз. Бәйшешек – ____ гүл.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "үйде өсетін"
+            },
+            {
+              "id": "b",
+              "text": "бір жылдық"
+            },
+            {
+              "id": "c",
+              "text": "түнде гүлдейтін"
+            },
+            {
+              "id": "d",
+              "text": "сәндік"
+            },
+            {
+              "id": "e",
+              "text": "бұлтты күні гүлдейтін"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "item"
+        },
+        {
+          "id": "question-20-2",
+          "type": "single-choice",
+          "prompt": "Мәтін мазмұнына сәйкес келетін ақпаратты таңдаңыз.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Бәйшешек көктемде гүлдейді."
+            },
+            {
+              "id": "b",
+              "text": "Запырангүл – тек түнде ғана гүлдейтін өсімдік."
+            },
+            {
+              "id": "c",
+              "text": "Бәйшешек тек Қазақстанда ғана өседі."
+            },
+            {
+              "id": "d",
+              "text": "Запырангүл наурызда, бәйшешек мамырда гүлдейді."
+            },
+            {
+              "id": "e",
+              "text": "Запырангүл бұлтты күндері жайқалып өседі."
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "item"
+        },
+        {
+          "id": "question-21-2",
+          "type": "single-choice",
+          "prompt": "Сұраққа жауап беріңіз. Қандай өсімдіктің сексенге жуық түрі бар?",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "Алатау бәйшешегінің"
+            },
+            {
+              "id": "b",
+              "text": "Корольков бәйшешегінің"
+            },
+            {
+              "id": "c",
+              "text": "Кетпен жотасындағы бәйшешектің"
+            },
+            {
+              "id": "d",
+              "text": "Бәйшешектің"
+            },
+            {
+              "id": "e",
+              "text": "Жоңғар Алатауы өсімдігінің"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "item"
+        },
+        {
+          "id": "question-22-2",
+          "type": "single-choice",
+          "prompt": "Асты сызылған сөздің мәтіндегі мағынасын табыңыз. Алоэ үй ішінде өсірілетін, әсем де денсаулыққа пайдалы әрі кең таралған өсімдік түрі.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "пайдасы көп"
+            },
+            {
+              "id": "b",
+              "text": "өте танымал"
+            },
+            {
+              "id": "c",
+              "text": "далада өсетін"
+            },
+            {
+              "id": "d",
+              "text": "үйде өсетін"
+            },
+            {
+              "id": "e",
+              "text": "тармақталып өсетін"
+            }
+          ],
+          "correctOptionIds": [
+            "a"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "item-2"
+        },
+        {
+          "id": "question-23-2",
+          "type": "single-choice",
+          "prompt": "Мәтіндегі негізгі ойды табыңыз.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "үй ішінде өсірілетіндігі"
+            },
+            {
+              "id": "b",
+              "text": "денсаулыққа пайдалы екендігі"
+            },
+            {
+              "id": "c",
+              "text": "суға төзімділігі"
+            },
+            {
+              "id": "d",
+              "text": "жапырақтарының жалпақтығы"
+            },
+            {
+              "id": "e",
+              "text": "дәмінің ащы екендігі"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "item-2"
+        },
+        {
+          "id": "question-24-2",
+          "type": "single-choice",
+          "prompt": "Мәтіндегі «ащы» сөзінің мағынасына жақын сөздер қатарын табыңыз.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "кермек, дәмді"
+            },
+            {
+              "id": "b",
+              "text": "тәтті, дәмді"
+            },
+            {
+              "id": "c",
+              "text": "қышқыл, тәтті"
+            },
+            {
+              "id": "d",
+              "text": "кермек, қышқыл"
+            },
+            {
+              "id": "e",
+              "text": "қою, тәтті"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "item-2"
+        },
+        {
+          "id": "question-25-2",
+          "type": "single-choice",
+          "prompt": "Мәтіннен 100 кубометр оттегінің килограмға шаққандағы үлесін табыңыз.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "20 келі"
+            },
+            {
+              "id": "b",
+              "text": "21 келі"
+            },
+            {
+              "id": "c",
+              "text": "210 келі"
+            },
+            {
+              "id": "d",
+              "text": "100 келі"
+            },
+            {
+              "id": "e",
+              "text": "120 келі"
+            }
+          ],
+          "correctOptionIds": [
+            "e"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "item-3"
+        },
+        {
+          "id": "question-26-2",
+          "type": "single-choice",
+          "prompt": "Мәтін мазмұны төменде берілген жауаптардың ішінен қай салаға тиесілі екендігін көрсетіңіз.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "биология"
+            },
+            {
+              "id": "b",
+              "text": "химия"
+            },
+            {
+              "id": "c",
+              "text": "математика"
+            },
+            {
+              "id": "d",
+              "text": "биотехнология"
+            },
+            {
+              "id": "e",
+              "text": "физиология"
+            }
+          ],
+          "correctOptionIds": [
+            "e"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "item-3"
+        },
+        {
+          "id": "question-27-2",
+          "type": "single-choice",
+          "prompt": "Мәтіндегі «шақырым» сөзінің ғылыми атауын табыңыз.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "сантиметр"
+            },
+            {
+              "id": "b",
+              "text": "километр"
+            },
+            {
+              "id": "c",
+              "text": "дециметр"
+            },
+            {
+              "id": "d",
+              "text": "милиметр"
+            },
+            {
+              "id": "e",
+              "text": "метр"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "item-3"
+        },
+        {
+          "id": "question-28-2",
+          "type": "single-choice",
+          "prompt": "«Тасбақа» сөзінің жасалуы.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "қайталану"
+            },
+            {
+              "id": "b",
+              "text": "қосарлану"
+            },
+            {
+              "id": "c",
+              "text": "бірігу"
+            },
+            {
+              "id": "d",
+              "text": "кірігу"
+            },
+            {
+              "id": "e",
+              "text": "қысқару"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "item-4"
+        },
+        {
+          "id": "question-29-2",
+          "type": "single-choice",
+          "prompt": "Сұраққа жауап беріңіз. Тасбақалар қартайғанда ішкі ағзаларының қызметі қалай өзгереді?",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "жұмысын баяулатады"
+            },
+            {
+              "id": "b",
+              "text": "жұмыс қарқынын арттырады"
+            },
+            {
+              "id": "c",
+              "text": "орта есеппен екі есе төмендейді"
+            },
+            {
+              "id": "d",
+              "text": "өзгеріссіз жұмыс жасайды"
+            },
+            {
+              "id": "e",
+              "text": "қызметі нашарлайды"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "item-4"
+        },
+        {
+          "id": "question-30-2",
+          "type": "single-choice",
+          "prompt": "Бос орынды толтырыңыз. Тасбақалар ___ тіршілік етеді.",
+          "points": 1,
+          "options": [
+            {
+              "id": "a",
+              "text": "жиырма жыл"
+            },
+            {
+              "id": "b",
+              "text": "бір жыл"
+            },
+            {
+              "id": "c",
+              "text": "екі ғасырдай"
+            },
+            {
+              "id": "d",
+              "text": "ұзақ өмір сүрмейді"
+            },
+            {
+              "id": "e",
+              "text": "бірнеше сағат"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ],
+          "explanation": "@eSepte_online",
+          "passageId": "item-4"
+        }
+      ]
+    }
+  ]
+}

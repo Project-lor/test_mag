@@ -1,8 +1,12 @@
 import {
   formatDateTime,
   t,
-} from "../core/i18n.js?v=20260612-catalog-social";
-import { renderSocialBlock } from "./social-block.js?v=20260612-catalog-social";
+} from "../core/i18n.js?v=20260622-instagram";
+import { renderSocialBlock } from "./social-block.js?v=20260622-instagram";
+import { resolveQuestionPassage } from "../core/passages.js?v=20260622-instagram";
+import { createPassageBlock } from "./passage-view.js?v=20260622-instagram";
+import { createQuestionTable } from "./table-view.js?v=20260622-instagram";
+import { renderMath } from "../core/math-render.js?v=20260622-instagram";
 
 const STATUS_META = {
   correct: {
@@ -171,6 +175,11 @@ function createReviewCard(questionResult, lookup, index) {
     );
   }
 
+  const passageBlock = createPassageBlock(
+    resolveQuestionPassage(section, question),
+    { compact: true },
+  );
+  const tableBlock = createQuestionTable(question?.table, { compact: true });
   const details = createElement("dl", "review-details");
   const selectedOptionIds =
     questionResult.selectedOptionIds ?? questionResult.selectedOptionId;
@@ -221,7 +230,10 @@ function createReviewCard(questionResult, lookup, index) {
     details.append(row);
   });
 
-  card.append(header, details);
+  card.append(header);
+  if (passageBlock) card.append(passageBlock);
+  if (tableBlock) card.append(tableBlock);
+  card.append(details);
   return card;
 }
 
@@ -352,6 +364,7 @@ export function renderResults(
     reviewHeading.tabIndex = -1;
     reviewHeading.focus({ preventScroll: true });
     review.scrollIntoView({ behavior: "smooth", block: "start" });
+    void renderMath(review);
   });
 
   resetButton.addEventListener("click", onReset);
@@ -370,4 +383,5 @@ export function renderResults(
 
   content.push(dashboard, actions, review, savedNotice);
   container.append(...content);
+  void renderMath(container);
 }

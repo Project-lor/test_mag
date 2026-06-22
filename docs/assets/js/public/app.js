@@ -1,18 +1,24 @@
-import { toAppError, AppError } from "../core/errors.js?v=20260612-catalog-social";
-import { fetchJson } from "../core/fetch-json.js?v=20260612-catalog-social";
+import { toAppError, AppError } from "../core/errors.js?v=20260622-instagram";
+import { fetchJson } from "../core/fetch-json.js?v=20260622-instagram";
 import {
   loadSavedLocale,
   setLocale,
   t,
   translateDocument,
-} from "../core/i18n.js?v=20260612-catalog-social";
+} from "../core/i18n.js?v=20260622-instagram";
 import {
   validateCatalog,
   validateTest,
-} from "../core/test-validator.js?v=20260612-catalog-social";
-import { renderCatalog } from "./catalog-view.js?v=20260612-catalog-social";
-import { initializeLanguageSwitcher } from "./language-switcher.js?v=20260612-catalog-social";
-import { renderTestRunner } from "./test-runner-view.js?v=20260612-catalog-social";
+} from "../core/test-validator.js?v=20260622-instagram";
+import { renderCatalog } from "./catalog-view.js?v=20260622-instagram";
+import { initializeLanguageSwitcher } from "./language-switcher.js?v=20260622-instagram";
+import { renderTestRunner } from "./test-runner-view.js?v=20260622-instagram";
+import {
+  decryptTest,
+  isLockedTest,
+  validateLockedTestEnvelope,
+} from "../core/locked-test.js?v=20260622-instagram";
+import { renderLockedTestAccess } from "./locked-test-view.js?v=20260622-instagram";
 
 const app = document.querySelector("#app");
 const catalogUrl = new URL("../../../content/tests/index.json", import.meta.url);
@@ -137,30 +143,64 @@ async function loadSelectedTest(catalog, testId) {
   }
 
   const testUrl = new URL(catalogEntry.file, catalogUrl);
-  const test = validateTest(
-    await fetchJson(testUrl, {
+  const loadedFile = await fetchJson(testUrl, {
       resourceName: t("resources.test", { title: catalogEntry.title }),
       notFoundCode: "TEST_FILE_NOT_FOUND",
       invalidJsonCode: "TEST_INVALID_JSON",
-    }),
-  );
-
-  if (test.id !== catalogEntry.id) {
-    throw new AppError(t("errors.testMismatch"), {
-      code: "TEST_SCHEMA_INVALID",
-      details: [
-        t("errors.catalogId", { id: catalogEntry.id }),
-        t("errors.testFileId", { id: test.id }),
-      ],
     });
+
+  const startRunner = (test) => {
+    if (test.id !== catalogEntry.id) {
+      throw new AppError(t("errors.testMismatch"), {
+        code: "TEST_SCHEMA_INVALID",
+        details: [
+          t("errors.catalogId", { id: catalogEntry.id }),
+          t("errors.testFileId", { id: test.id }),
+        ],
+      });
+    }
+
+    document.title = `${test.title} | eSepte ONLINE`;
+    const controller = renderTestRunner(app, test, testUrl);
+    rerenderCurrentView = () => {
+      document.title = `${test.title} | eSepte ONLINE`;
+      controller.rerender();
+    };
+  };
+
+  if (isLockedTest(loadedFile) || catalogEntry.locked === true) {
+    let envelope;
+    try {
+      envelope = validateLockedTestEnvelope(loadedFile);
+    } catch {
+      throw new AppError(t("locked.invalidFile"), {
+        code: "TEST_SCHEMA_INVALID",
+      });
+    }
+    if (envelope.id !== catalogEntry.id) {
+      throw new AppError(t("errors.testMismatch"), {
+        code: "TEST_SCHEMA_INVALID",
+      });
+    }
+    document.title = `${envelope.title} | eSepte ONLINE`;
+    const controller = renderLockedTestAccess(app, {
+      envelope,
+      onUnlock: async (accessCode) => {
+        const decrypted = validateTest(await decryptTest(envelope, accessCode));
+        if (
+          decrypted.id !== envelope.id ||
+          decrypted.version !== envelope.version
+        ) {
+          throw new Error("Locked metadata mismatch");
+        }
+        startRunner(decrypted);
+      },
+    });
+    rerenderCurrentView = () => controller.rerender();
+    return;
   }
 
-  document.title = `${test.title} | OpenTest`;
-  const controller = renderTestRunner(app, test, testUrl);
-  rerenderCurrentView = () => {
-    document.title = `${test.title} | OpenTest`;
-    controller.rerender();
-  };
+  startRunner(validateTest(loadedFile));
 }
 
 async function initialize() {

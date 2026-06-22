@@ -1,9 +1,14 @@
 const SAFE_STYLES = new Set([
   "telegram",
   "whatsapp",
+  "instagram",
   "primary",
   "secondary",
 ]);
+
+export function resolveSocialStyle(style) {
+  return SAFE_STYLES.has(style) ? style : "secondary";
+}
 
 function isSafeExternalUrl(value) {
   try {
@@ -31,8 +36,7 @@ export function renderSocialBlock(source, id = source?.id || "catalog") {
     (link) =>
       link &&
       typeof link.label === "string" &&
-      isSafeExternalUrl(link.url) &&
-      (link.style === undefined || SAFE_STYLES.has(link.style)),
+      isSafeExternalUrl(link.url),
   );
 
   if (links.length === 0) {
@@ -53,7 +57,7 @@ export function renderSocialBlock(source, id = source?.id || "catalog") {
   links.forEach((link) => {
     const item = document.createElement("li");
     const anchor = document.createElement("a");
-    const style = SAFE_STYLES.has(link.style) ? link.style : "secondary";
+    const style = resolveSocialStyle(link.style);
     anchor.className = `social-block__link social-block__link--${style}`;
     anchor.href = link.url;
     anchor.target = "_blank";

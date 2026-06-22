@@ -9,6 +9,14 @@ import {
   toOptionIdArray,
 } from "../docs/assets/js/core/answers.js";
 import { createQuestionFlow } from "../docs/assets/js/core/question-flow.js";
+import { resolveSocialStyle } from "../docs/assets/js/public/social-block.js";
+import { normalizePlainMathDelimiters } from "../docs/assets/js/core/math-render.js";
+import { resolveQuestionPassage } from "../docs/assets/js/core/passages.js";
+import {
+  decryptTest,
+  encryptTest,
+  validateLockedTestEnvelope,
+} from "../docs/assets/js/core/locked-test.js";
 import { calculateResult } from "../docs/assets/js/core/scoring.js";
 import {
   validateCatalog,
@@ -99,6 +107,95 @@ test("validates safe catalog and test fixtures", () => {
   assert.equal(validateTest(createTest()).id, "dynamic-test");
 });
 
+test("validates and resolves shared and question-level passages", () => {
+  const fixture = createTest();
+  const section = fixture.sections[0];
+  const question = section.questions[0];
+  section.passages = [
+    {
+      id: "shared-reading",
+      title: "Shared reading",
+      text: "First paragraph.\n\nSecond paragraph.",
+    },
+  ];
+  question.passageId = "shared-reading";
+
+  assert.equal(validateTest(fixture), fixture);
+  assert.equal(resolveQuestionPassage(section, question), section.passages[0]);
+
+  question.passage = {
+    title: "Question reading",
+    text: "Question-specific text.",
+  };
+  assert.equal(resolveQuestionPassage(section, question), question.passage);
+
+  delete question.passage;
+  question.passageId = "missing-reading";
+  assert.throws(() => validateTest(fixture), {
+    code: "TEST_SCHEMA_INVALID",
+  });
+
+  question.passageId = "shared-reading";
+  section.passages.push({
+    id: "shared-reading",
+    title: "Duplicate",
+    text: "Duplicate passage.",
+  });
+  assert.throws(() => validateTest(fixture), {
+    code: "TEST_SCHEMA_INVALID",
+  });
+});
+
+test("validates optional question tables without affecting older questions", () => {
+  const fixture = createTest();
+  const question = fixture.sections[0].questions[0];
+  question.table = {
+    title: "Student Scores",
+    headers: ["Name", "English"],
+    rows: [
+      ["Ali", "85"],
+      ["Sara", "92"],
+    ],
+  };
+
+  assert.equal(validateTest(fixture), fixture);
+  delete question.table;
+  assert.equal(validateTest(fixture), fixture);
+
+  question.table = { headers: ["Name"], rows: [[42]] };
+  assert.throws(() => validateTest(fixture), {
+    code: "TEST_SCHEMA_INVALID",
+  });
+});
+
+test("normalizes math-looking parentheses and brackets without changing prose", () => {
+  const source = String.raw`Compare (a=15\cdot\sqrt{81}) with (Recommended). Block [x^2+y^2]. Keep $b=2$ and \(c=3\).`;
+  assert.equal(
+    normalizePlainMathDelimiters(source),
+    String.raw`Compare \(a=15\cdot\sqrt{81}\) with (Recommended). Block \[x^2+y^2\]. Keep $b=2$ and \(c=3\).`,
+  );
+});
+
+test("encrypts and decrypts locked tests without plaintext content", async () => {
+  const fixture = createTest();
+  const envelope = await encryptTest(fixture, "correct-access-code");
+  const serialized = JSON.stringify(envelope);
+
+  assert.equal(validateLockedTestEnvelope(envelope), envelope);
+  assert.equal(envelope.locked, true);
+  assert.equal(envelope.encryption.algorithm, "AES-GCM");
+  assert.equal(envelope.encryption.kdf, "PBKDF2-SHA256");
+  assert.equal(envelope.encryption.iterations, 150000);
+  assert.equal("sections" in envelope, false);
+  assert.equal(serialized.includes("correctOptionIds"), false);
+  assert.equal(serialized.includes("First question"), false);
+  assert.deepEqual(await decryptTest(envelope, "correct-access-code"), fixture);
+  await assert.rejects(
+    decryptTest(envelope, "wrong-access-code"),
+    (error) => error.code === "UNLOCK_FAILED",
+  );
+});
+
 test("validates optional catalog social blocks and link styles", () => {
   const catalog = {
     schemaVersion: 1,
@@ -115,12 +212,24 @@ test("validates optional catalog social blocks and link styles", () => {
           label: "Default style",
           url: "https://example.com/more",
         },
+        {
+          label: "Instagram",
+          url: "https://www.instagram.com/esepte.online",
+          style: "instagram",
+        },
+        {
+          label: "Future network",
+          url: "https://example.com/future",
+          style: "future-network",
+        },
       ],
     },
     tests: [],
   };
 
   assert.equal(validateCatalog(catalog), catalog);
+  assert.equal(resolveSocialStyle("instagram"), "instagram");
+  assert.equal(resolveSocialStyle("future-network"), "secondary");
 
   const olderCatalog = {
     schemaVersion: 1,

@@ -1,11 +1,11 @@
 export const kk = {
   meta: {
-    catalogTitle: "Қолжетімді тесттер | OpenTest",
+    catalogTitle: "Қолжетімді тесттер | eSepte ONLINE",
   },
   shell: {
     description: "Жаттығу тесттерін тапсыруға арналған статикалық платформа.",
     skipToContent: "Мазмұнға өту",
-    homeLabel: "OpenTest басты беті",
+    homeLabel: "eSepte ONLINE басты беті",
     primaryNavigation: "Негізгі навигация",
     availableTests: "Қолжетімді тесттер",
     about: "Платформа туралы",
@@ -14,7 +14,7 @@ export const kk = {
     loadingMessage: "Осы сайттан өзекті каталог жүктелуде.",
     footerPlatform: "Статикалық тест платформасы",
     footerAccount: "Тіркелу қажет емес",
-    noscript: "OpenTest каталогын жүктеу үшін JavaScript қажет.",
+    noscript: "eSepte ONLINE каталогын жүктеу үшін JavaScript қажет.",
     languageSwitcher: "Интерфейс тілі",
     languageChanged: "Интерфейс тілі өзгертілді",
   },
@@ -28,6 +28,7 @@ export const kk = {
     open: "Тестті ашу",
     openLabel: "«{title}» тестін ашу",
     practiceTest: "Жаттығу тесті",
+    locked: "Жабық тест",
     section: {
       one: "{count} бөлім",
       few: "{count} бөлім",
@@ -38,6 +39,15 @@ export const kk = {
       few: "{count} сұрақ",
       many: "{count} сұрақ",
     },
+  },
+  locked: {
+    label: "Жабық тест",
+    inputLabel: "Кіру кодын енгізіңіз",
+    open: "Тестті ашу",
+    opening: "Код тексерілуде…",
+    invalidCode: "Кіру коды қате немесе тест файлы зақымдалған.",
+    invalidFile: "Жабық тест файлының пішімі дұрыс емес.",
+    note: "Код тек осы қойындыда тексеріледі және браузерде сақталмайды.",
   },
   resources: {
     json: "JSON ресурсы",
@@ -206,6 +216,13 @@ export const kk = {
     audioObject: "{path}.audio объект болуы керек.",
     audioPath: "{path}.audio.src қауіпсіз салыстырмалы жол болуы керек.",
     audioCaption: "{path}.audio.caption көрсетілсе, жол болуы керек.",
+    passageObject: "{path} оқу мәтінінің объектісі болуы керек.",
+    passageTitle: "{path}.title көрсетілсе, жол болуы керек.",
+    passageText: "{path}.text оқу мәтінін қамтуы керек.",
+    passageIdText: "{path}.passageId бос емес жол болуы керек.",
+    passageReference: "{path}.passageId жоқ «{id}» мәтініне сілтейді.",
+    passagesArray: "{path}.passages көрсетілсе, массив болуы керек.",
+    duplicatePassage: "{path}.id «{id}» мәтін ID-сін қайталайды.",
     object: "{path} объект болуы керек.",
     duplicateQuestion: "{path}.id «{id}» сұрақ ID-сін қайталайды.",
     questionType:
@@ -229,6 +246,7 @@ export const kk = {
     catalogFilePath:
       "{path}.file index.json файлына қатысты қауіпсіз жол болуы керек.",
     publishedBoolean: "{path}.published көрсетілсе, true немесе false болуы керек.",
+    lockedBoolean: "{path}.locked көрсетілсе, true немесе false болуы керек.",
     version: "version оң бүтін сан болуы керек.",
     headerLinksArray: "headerLinks өрісі массив болуы керек.",
     unsupportedProtocol: "{path}.url қолдау көрсетілмейтін протокол қолданады.",
@@ -250,5 +268,12 @@ export const kk = {
     watermarkText: "watermark.text көрсетілсе, жол болуы керек.",
     watermarkOpacity: "watermark.opacity 0 мен 1 аралығындағы сан болуы керек.",
     watermarkSize: "watermark.size small, medium немесе large болуы керек.",
+    tableObject: "{path} нысан болуы керек.",
+    tableTitle: "{path}.title көрсетілсе, жол болуы керек.",
+    tableHeaders: "{path}.headers көрсетілсе, жолдар массиві болуы керек.",
+    tableHeaderCells: "{path}.headers ішіндегі әр ұяшық жол болуы керек.",
+    tableRows: "{path}.rows міндетті және массив болуы керек.",
+    tableRow: "{path}.rows ішіндегі {row}-жол массив болуы керек.",
+    tableCells: "{path}.rows ішіндегі {row}-жолдың әр ұяшығы жол болуы керек.",
   },
 };

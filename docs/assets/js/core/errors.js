@@ -1,4 +1,4 @@
-import { t } from "./i18n.js?v=20260612-catalog-social";
+import { t } from "./i18n.js?v=20260622-instagram";
 
 export class AppError extends Error {
   constructor(message, options = {}) {

@@ -1,15 +1,19 @@
 import { createQuestionFlow } from "../core/question-flow.js";
 import { createAttemptStorage } from "../core/attempt-storage.js";
-import { calculateAttemptProgress } from "../core/attempt-progress.js?v=20260612-catalog-social";
+import { calculateAttemptProgress } from "../core/attempt-progress.js?v=20260622-instagram";
 import {
   isAnsweredValue,
   normalizeQuestionAnswer,
 } from "../core/answers.js";
-import { t, tn } from "../core/i18n.js?v=20260612-catalog-social";
-import { calculateResult } from "../core/scoring.js?v=20260612-catalog-social";
+import { t, tn } from "../core/i18n.js?v=20260622-instagram";
+import { calculateResult } from "../core/scoring.js?v=20260622-instagram";
+import { renderMath } from "../core/math-render.js?v=20260622-instagram";
 import { resolveWatermark } from "../core/watermark.js";
-import { renderResults } from "./results-view.js?v=20260612-catalog-social";
-import { renderSocialBlock } from "./social-block.js?v=20260612-catalog-social";
+import { resolveQuestionPassage } from "../core/passages.js?v=20260622-instagram";
+import { createPassageBlock } from "./passage-view.js?v=20260622-instagram";
+import { createQuestionTable } from "./table-view.js?v=20260622-instagram";
+import { renderResults } from "./results-view.js?v=20260622-instagram";
+import { renderSocialBlock } from "./social-block.js?v=20260622-instagram";
 
 let mediaCaptionId = 0;
 
@@ -436,6 +440,15 @@ function createQuestionWorkspace({
   header.append(sectionTitle, counter, sectionCounter);
 
   const questionForm = createElement("div", "question-form");
+  const passage = resolveQuestionPassage(section, question);
+  const passageBlock = createPassageBlock(passage);
+  if (passageBlock) {
+    questionForm.append(passageBlock);
+  }
+  const tableBlock = createQuestionTable(question.table);
+  if (tableBlock) {
+    questionForm.append(tableBlock);
+  }
   const prompt = createElement("h1", "question-form__prompt", question.prompt);
   prompt.id = `question-title-${question.id}`;
   prompt.tabIndex = -1;
@@ -1019,6 +1032,7 @@ export function renderTestRunner(container, test, testUrl) {
 
     content.push(layout);
     container.replaceChildren(...content);
+    void renderMath(container);
 
     if (focusPrompt) {
       prompt.focus({ preventScroll: true });

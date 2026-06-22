@@ -1,5 +1,5 @@
-import { en } from "./locales/en.js?v=20260612-catalog-social";
-import { kk } from "./locales/kk.js?v=20260612-catalog-social";
+import { en } from "./locales/en.js?v=20260622-instagram";
+import { kk } from "./locales/kk.js?v=20260622-instagram";
 
 export const DEFAULT_LOCALE = "ru";
 export const UI_LANGUAGE_KEY = "test-platform:ui-language";
@@ -8,12 +8,12 @@ export const SUPPORTED_LOCALES = ["ru", "kk", "en"];
 const dictionaries = {
   ru: {
     meta: {
-      catalogTitle: "Доступные тесты | OpenTest",
+      catalogTitle: "Доступные тесты | eSepte ONLINE",
     },
     shell: {
       description: "Статическая платформа для прохождения тренировочных тестов.",
       skipToContent: "Перейти к содержимому",
-      homeLabel: "Главная страница OpenTest",
+      homeLabel: "Главная страница eSepte ONLINE",
       primaryNavigation: "Основная навигация",
       availableTests: "Доступные тесты",
       about: "О платформе",
@@ -22,7 +22,8 @@ const dictionaries = {
       loadingMessage: "Загружаем актуальный каталог с этого сайта.",
       footerPlatform: "Статическая тестовая платформа",
       footerAccount: "Регистрация не требуется",
-      noscript: "Для загрузки каталога тестов OpenTest требуется JavaScript.",
+      noscript:
+        "Для загрузки каталога тестов eSepte ONLINE требуется JavaScript.",
       languageSwitcher: "Язык интерфейса",
       languageChanged: "Язык интерфейса изменён",
     },
@@ -36,6 +37,7 @@ const dictionaries = {
       open: "Открыть тест",
       openLabel: "Открыть тест «{title}»",
       practiceTest: "Тренировочный тест",
+      locked: "Закрытый тест",
       section: {
         one: "{count} раздел",
         few: "{count} раздела",
@@ -46,6 +48,15 @@ const dictionaries = {
         few: "{count} вопроса",
         many: "{count} вопросов",
       },
+    },
+    locked: {
+      label: "Закрытый тест",
+      inputLabel: "Введите код доступа",
+      open: "Открыть тест",
+      opening: "Проверяем код…",
+      invalidCode: "Неверный код доступа или повреждённый файл теста.",
+      invalidFile: "Файл закрытого теста имеет некорректный формат.",
+      note: "Код проверяется только в этой вкладке и не сохраняется в браузере.",
     },
     resources: {
       json: "JSON-ресурс",
@@ -216,6 +227,14 @@ const dictionaries = {
       audioObject: "{path}.audio должен быть объектом.",
       audioPath: "{path}.audio.src должен быть безопасным относительным путём.",
       audioCaption: "{path}.audio.caption должен быть строкой, если он указан.",
+      passageObject: "{path} должен быть объектом текста для чтения.",
+      passageTitle: "{path}.title должен быть строкой, если он указан.",
+      passageText: "{path}.text должен содержать текст для чтения.",
+      passageIdText: "{path}.passageId должен быть непустой строкой.",
+      passageReference:
+        "{path}.passageId ссылается на отсутствующий текст «{id}».",
+      passagesArray: "{path}.passages должен быть массивом, если он указан.",
+      duplicatePassage: "{path}.id повторяет ID текста «{id}».",
       object: "{path} должен быть объектом.",
       duplicateQuestion: "{path}.id повторяет ID вопроса «{id}».",
       questionType:
@@ -240,6 +259,8 @@ const dictionaries = {
         "{path}.file должен быть безопасным путём относительно index.json.",
       publishedBoolean:
         "{path}.published должен быть true или false, если он указан.",
+      lockedBoolean:
+        "{path}.locked должен быть true или false, если он указан.",
       version: "version должен быть положительным целым числом.",
       headerLinksArray: "Поле headerLinks должно быть массивом.",
       unsupportedProtocol: "{path}.url использует неподдерживаемый протокол.",
@@ -270,6 +291,16 @@ const dictionaries = {
         "Поле watermark.opacity должно быть числом от 0 до 1.",
       watermarkSize:
         "Поле watermark.size должно быть равно small, medium или large.",
+      tableObject: "{path} должно быть объектом.",
+      tableTitle: "{path}.title должен быть строкой, если он указан.",
+      tableHeaders:
+        "{path}.headers должен быть массивом строк, если он указан.",
+      tableHeaderCells:
+        "Каждая ячейка {path}.headers должна быть строкой.",
+      tableRows: "{path}.rows обязателен и должен быть массивом.",
+      tableRow: "Строка {row} в {path}.rows должна быть массивом.",
+      tableCells:
+        "Каждая ячейка строки {row} в {path}.rows должна быть строкой.",
     },
   },
   kk,

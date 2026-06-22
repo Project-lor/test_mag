@@ -3,7 +3,7 @@ import {
   saveLocale,
   t,
   translateDocument,
-} from "../core/i18n.js?v=20260612-catalog-social";
+} from "../core/i18n.js?v=20260622-instagram";
 
 const LANGUAGE_LABELS = {
   ru: "Русский",

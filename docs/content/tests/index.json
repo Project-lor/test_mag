@@ -6,40 +6,30 @@
     "links": [
       {
         "label": "Telegram-канал",
-        "url": "https://example.com",
+        "url": "https://t.me/esepte_online_2024",
         "style": "telegram"
       },
       {
         "label": "WhatsApp",
-        "url": "https://example.com",
+        "url": "http://wa.me/77066782676",
         "style": "whatsapp"
       },
       {
-        "label": "Telegram лично",
-        "url": "https://example.com",
-        "style": "telegram"
+        "label": "Instagram",
+        "url": "https://www.instagram.com/esepte.online?igsh=MW95bmNkd2k0Y3Fxcg%3D%3D&utm_source=qr",
+        "style": "instagram"
       }
     ]
   },
   "tests": [
     {
-      "id": "sample-test",
-      "title": "Пробный вступительный тест",
-      "description": "Математика, логическое мышление и русский язык.",
-      "file": "sample-test/test.json",
-      "language": "ru",
-      "sectionCount": 3,
-      "questionCount": 6,
-      "published": true
-    },
-    {
-      "id": "magistratura",
-      "title": "Тест",
-      "description": "Тест",
-      "file": "magistratura/test.json",
-      "language": "ru",
+      "id": "new-test",
+      "title": "Вариант 1",
+      "description": "АҒЫЛШЫН, АНАЛИТИКАЛЫҚ ОЙЛАУ",
+      "file": "new-test/test.json",
+      "language": "kk",
       "sectionCount": 2,
-      "questionCount": 2,
+      "questionCount": 80,
       "published": true
     }
   ]

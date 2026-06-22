@@ -1,5 +1,5 @@
-import { t, tn } from "../core/i18n.js?v=20260612-catalog-social";
-import { renderSocialBlock } from "./social-block.js?v=20260612-catalog-social";
+import { t, tn } from "../core/i18n.js?v=20260622-instagram";
+import { renderSocialBlock } from "./social-block.js?v=20260622-instagram";
 
 function createTestCard(test) {
   const article = document.createElement("article");
@@ -31,6 +31,12 @@ function createTestCard(test) {
       : t("catalog.practiceTest");
 
   content.append(title, description, metadata);
+  if (test.locked === true) {
+    const locked = document.createElement("span");
+    locked.className = "test-card__locked";
+    locked.textContent = `🔒 ${t("catalog.locked")}`;
+    content.append(locked);
+  }
 
   const action = document.createElement("a");
   action.className = "test-card__action";

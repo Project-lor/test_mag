@@ -1,17 +1,11 @@
 import { AppError } from "./errors.js";
-import { t } from "./i18n.js?v=20260612-catalog-social";
+import { t } from "./i18n.js?v=20260622-instagram";
 
 const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const SUPPORTED_SCHEMA_VERSION = 1;
 const SUPPORTED_QUESTION_TYPES = new Set([
   "single-choice",
   "multiple-choice",
-]);
-const SUPPORTED_SOCIAL_STYLES = new Set([
-  "telegram",
-  "whatsapp",
-  "primary",
-  "secondary",
 ]);
 const SUPPORTED_WATERMARK_SIZES = new Set(["small", "medium", "large"]);
 
@@ -98,12 +92,6 @@ function validateSocialBlock(socialBlock, issues) {
     if (!isSafeExternalUrl(link.url)) {
       issues.push(t("validation.socialUrl", { path }));
     }
-    if (
-      link.style !== undefined &&
-      !SUPPORTED_SOCIAL_STYLES.has(link.style)
-    ) {
-      issues.push(t("validation.socialStyle", { path }));
-    }
   });
 }
 
@@ -189,7 +177,60 @@ function validateMedia(media, path, issues) {
   }
 }
 
-function validateQuestion(question, path, seenQuestionIds, issues) {
+function validatePassage(passage, path, issues, { requireId = false } = {}) {
+  if (!isRecord(passage)) {
+    issues.push(t("validation.passageObject", { path }));
+    return false;
+  }
+
+  if (requireId) {
+    validateId(passage.id, `${path}.id`, issues);
+  }
+  if (passage.title !== undefined && typeof passage.title !== "string") {
+    issues.push(t("validation.passageTitle", { path }));
+  }
+  if (!hasText(passage.text)) {
+    issues.push(t("validation.passageText", { path }));
+  }
+  return true;
+}
+
+function validateTable(table, path, issues) {
+  if (table === undefined) return;
+  if (!isRecord(table)) {
+    issues.push(t("validation.tableObject", { path }));
+    return;
+  }
+  if (table.title !== undefined && typeof table.title !== "string") {
+    issues.push(t("validation.tableTitle", { path }));
+  }
+  if (table.headers !== undefined) {
+    if (!Array.isArray(table.headers)) {
+      issues.push(t("validation.tableHeaders", { path }));
+    } else if (table.headers.some((cell) => typeof cell !== "string")) {
+      issues.push(t("validation.tableHeaderCells", { path }));
+    }
+  }
+  if (!Array.isArray(table.rows)) {
+    issues.push(t("validation.tableRows", { path }));
+    return;
+  }
+  table.rows.forEach((row, rowIndex) => {
+    if (!Array.isArray(row)) {
+      issues.push(t("validation.tableRow", { path, row: rowIndex + 1 }));
+    } else if (row.some((cell) => typeof cell !== "string")) {
+      issues.push(t("validation.tableCells", { path, row: rowIndex + 1 }));
+    }
+  });
+}
+
+function validateQuestion(
+  question,
+  path,
+  seenQuestionIds,
+  sectionPassageIds,
+  issues,
+) {
   if (!isRecord(question)) {
     issues.push(t("validation.object", { path }));
     return;
@@ -211,6 +252,24 @@ function validateQuestion(question, path, seenQuestionIds, issues) {
   if (!hasText(question.prompt)) {
     issues.push(t("validation.required", { path: `${path}.prompt` }));
   }
+
+  if (question.passage !== undefined) {
+    validatePassage(question.passage, `${path}.passage`, issues);
+  }
+  if (question.passageId !== undefined) {
+    if (!hasText(question.passageId)) {
+      issues.push(t("validation.passageIdText", { path }));
+    } else if (!sectionPassageIds.has(question.passageId)) {
+      issues.push(
+        t("validation.passageReference", {
+          path,
+          id: question.passageId,
+        }),
+      );
+    }
+  }
+
+  validateTable(question.table, `${path}.table`, issues);
 
   if (
     question.points !== undefined &&
@@ -358,6 +417,9 @@ export function validateCatalog(catalog) {
     ) {
       issues.push(t("validation.publishedBoolean", { path }));
     }
+    if (test.locked !== undefined && typeof test.locked !== "boolean") {
+      issues.push(t("validation.lockedBoolean", { path }));
+    }
   });
 
   throwValidationError(t("validation.catalogName"), issues);
@@ -460,6 +522,29 @@ export function validateTest(test) {
       issues.push(t("validation.descriptionText", { path }));
     }
 
+    const sectionPassageIds = new Set();
+    if (section.passages !== undefined) {
+      if (!Array.isArray(section.passages)) {
+        issues.push(t("validation.passagesArray", { path }));
+      } else {
+        section.passages.forEach((passage, passageIndex) => {
+          const passagePath = `${path}.passages[${passageIndex}]`;
+          if (!validatePassage(passage, passagePath, issues, { requireId: true })) {
+            return;
+          }
+          if (sectionPassageIds.has(passage.id)) {
+            issues.push(
+              t("validation.duplicatePassage", {
+                path: passagePath,
+                id: passage.id,
+              }),
+            );
+          }
+          sectionPassageIds.add(passage.id);
+        });
+      }
+    }
+
     if (!Array.isArray(section.questions) || section.questions.length === 0) {
       issues.push(t("validation.questions", { path }));
       return;
@@ -470,6 +555,7 @@ export function validateTest(test) {
         question,
         `${path}.questions[${questionIndex}]`,
         seenQuestionIds,
+        sectionPassageIds,
         issues,
       );
     });
